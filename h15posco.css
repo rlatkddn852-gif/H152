@@ -1,0 +1,519 @@
+@charset "utf-8";
+@import url("https://fonts.googleapis.com/css?family=Roboto&display=swap");
+@import url("https://fonts.googleapis.com/css?family=Oswald&display=swap");
+@import url("https://fonts.googleapis.com/css?family=Playfair+Display&display=swap");
+
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+    word-break: keep-all;
+    outline: 0px solid silver;
+}
+
+img {
+    width: 100px;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    font-size: 0.9rem;
+    line-height: 1rem;
+    color: #999;
+    letter-spacing: 0.1px;
+}
+
+
+h1,
+h2,
+h3 {
+    font-family: "Oswald", sans-serif;
+}
+
+h1 {
+    font-size: 4rem;
+    line-height: 4rem;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: 2.4rem;
+    line-height: 2.4rem;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+h3 {
+    font-size: 1.4rem;
+    line-height: 1.4rem;
+}
+
+h4,
+h5 {
+    font-family: "Playfair Display", serif;
+}
+
+h4 {
+    font-size: 1.1rem;
+    line-height: 1.1rem;
+    font-family: sans-serif;
+    line-height: 30px;
+}
+
+h5 {
+    font-size: 0.7rem;
+    line-height: 0.7rem;
+}
+
+/* Disien */
+.pa {
+    padding: 50px 20px;
+}
+
+.ma {
+    margin: 50px 10%;
+}
+
+.no-border {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    color: inherit;
+    text-decoration: none;
+}
+
+.no-bold {
+    font-weight: normal;
+}
+
+.no-link-co {
+    text-decoration: none;
+    color: inherit;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.circle-icon {
+    width: 62px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    border: 1px solid #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.line {
+    width: 22px;
+    height: 2px;
+    background-color: #fff;
+    border-radius: 1px;
+}
+
+.link-icon {
+    display: inline-block;
+    background: url(https://www.posco.co.kr/docs/kor7/jsp/resources/images/common/ico_footer_link.png)no-repeat center/cover;
+    width: 10px;
+    height: 10px;
+    margin-left: 5px;
+    vertical-align: middle;
+}
+
+.news {
+    position: fixed;
+    right: -35px;
+    top: 50%;
+    transition: 0.3s ease;
+    z-index: 5;
+}
+
+.news:hover {
+    transform: translate(-35px);
+}
+
+.report {
+    width: 80px;
+    height: 160px;
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid #ddd;
+    border-radius: 50px;
+    text-align: center;
+    position: fixed;
+    right: 15px;
+    bottom: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    z-index: 5;
+}
+
+.report>div>a>:nth-child(1) {
+    width: 40px;
+}
+
+.report>div>a>:nth-child(2) {
+    color: black;
+    font-size: 0.8rem;
+}
+
+.report div a :nth-child(3) {
+    background-color: #333;
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    padding: 16px;
+}
+
+
+/* mobile start */
+
+header {
+    position: absolute;
+    padding: 0 20px;
+    width: 100%;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+}
+
+header>:last-child>a {
+    color: #fff;
+    margin: 2px;
+}
+
+main {
+    position: relative;
+    background-color: black;
+    width: 100%;
+}
+
+main>:nth-child(1) video {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    object-position: center;
+}
+
+main>:nth-child(2) {
+    position: absolute;
+    bottom: 5%;
+    right: 5%;
+}
+
+main>:nth-child(2) {
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+    color: white;
+}
+
+main>:nth-child(2)>:nth-child(1) {
+    border: 1px solid white;
+    padding: 20px 40px;
+    font-size: 1.0rem;
+    font-weight: bold;
+}
+
+main>:nth-child(2)>:nth-child(2) {
+    background-color: #aaaaaa80;
+    border-radius: 50%;
+    padding: 10px;
+    color: white;
+    font-size: 2rem;
+}
+
+.vision {
+    position: relative;
+}
+
+.vision>:nth-child(1) {
+    background: url(https://www.posco.co.kr/docs/kor7/jsp/resources/images/main/main_carbon_02.jpg)no-repeat center/cover;
+    width: 100%;
+    height: 100vh;
+}
+
+.vision>:nth-child(2) {
+    position: absolute;
+    background-color: #00000090;
+    border-radius: 7.5%;
+    padding: 30px;
+    width: 90%;
+    height: 28%;
+    color: white;
+    top: 65%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.vision>:nth-child(2) h2,
+.vision>:nth-child(2) h4 {
+    font-weight: normal;
+}
+
+.vision>:nth-child(2) h2,
+.vision>:nth-child(2)>div {
+    text-align: left;
+    line-height: 50px;
+}
+
+.vision>:nth-child(2) h4 {
+    margin: 20px 0;
+}
+
+.vision>:nth-child(2)>:nth-child(3) {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.vision>:nth-child(2)>:nth-child(3) p {
+    display: none;
+}
+
+.vision>:last-child {
+    position: absolute;
+    background-color: #514e53;
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    bottom: 5%;
+    right: 5%;
+}
+
+.vision>:last-child a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.vision>:last-child a img {
+    width: 30px;
+    height: 20px;
+}
+
+.vision>:last-child a p {
+    color: white;
+}
+
+.menu {
+    background-color: #eee;
+}
+
+.menu img {
+    margin: 50px 0;
+}
+
+.menu>:nth-child(2)>:nth-child(1) {
+    display: flex;
+    justify-content: start;
+    margin-bottom: 50px;
+    color: black;
+    gap: 40px;
+}
+
+.menu>:nth-child(2)>:nth-child(1) section {
+    line-height: 40px;
+}
+
+.menu>:nth-child(2)>:nth-child(1) h6 {
+    font-size: 1.3rem;
+}
+
+.menu>:nth-child(2)>:nth-child(1) p {
+    font-size: 1.0rem;
+}
+
+.menu>:nth-child(2)>:nth-child(2) {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.menu>:nth-child(2)>:nth-child(2) img {
+    filter: invert(1) brightness(0.8);
+}
+
+.menu>:nth-child(2)>:nth-child(2) :not(:nth-child(1)) {
+    padding: 16px;
+    width: 50px;
+    height: 50px;
+    aspect-ratio: 1 / 1;
+    border: 1px solid #333;
+    border-radius: 50%;
+}
+
+.menu>:nth-child(2)>:nth-child(2) :first-child {
+    padding: 15px 20px;
+    width: 110px;
+    height: 50px;
+    border: 1px solid #333;
+    border-radius: 30px;
+}
+
+.menu>:nth-child(2)>:nth-child(3) select {
+    background-color: transparent;
+    padding: 0 20px;
+    /* background-color: red; */
+    width: 100%;
+    height: 70px;
+    /* appearance: none; */
+    /*  기본디자인을 제거해줌 */
+}
+
+.menu>:last-child {
+    margin-bottom: 0px;
+}
+
+footer {
+    background-color: #333;
+    width: 100%;
+}
+
+footer>:nth-child(1) {
+    font-size: 1.3rem;
+    line-height: 50px;
+}
+
+footer>:nth-child(2) {
+    padding-top: 80px;
+    font-size: 1.0rem;
+    line-height: 40px;
+}
+
+
+/* laptop start */
+
+@media screen and (min-width: 1366px) {
+
+    .vision {
+        display: flex;
+    }
+
+    .vision>:nth-child(1) {
+        width: 50%;
+        height: 100vh;
+    }
+
+    .vision>:nth-child(2) {
+        position: static;
+        width: 50%;
+        height: 100vh;
+        top: unset;
+        left: unset;
+        transform: none;
+        background-color: transparent;
+        color: black;
+        padding-left: 100px;
+        justify-content: center;
+    }
+
+    .vision>:nth-child(2) h2 {
+        font-size: 4.0rem;
+        line-height: 80px;
+    }
+
+    .vision>:nth-child(2) h4 {
+        font-size: 1.2rem;
+        line-height: 50px;
+    }
+
+    .vision>:nth-child(2) div a,
+    .vision>:nth-child(2) div p {
+        font-size: 2.0rem;
+        line-height: 80px;
+    }
+
+    .vision>:nth-child(2)>:nth-child(3) {
+        width: 400px;
+        border-bottom: 1px solid gray;
+    }
+
+    .vision>:nth-child(2)>:nth-child(3) p {
+        display: block;
+    }
+
+    .menu {
+        position: relative;
+        background-color: #f4f4f4;
+        padding: 50px 20%;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+    .menu>div {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+    .menu>:nth-child(2)>:nth-child(1) {
+        display: flex;
+        /* background-color: red; */
+        width: 40%;
+        justify-content: space-between;
+    }
+
+    .menu>:nth-child(2)>:nth-child(2) {
+        width: 400px;
+    }
+
+    .menu>:nth-child(2)>:nth-child(3) {
+        width: 300px;
+    }
+
+    .menu>:first-child {
+        width: 88px;
+        height: 24px;
+    }
+
+    .menu>:last-child {
+        position: absolute;
+        width: 113px;
+        height: 77px;
+        right: 20%;
+        bottom: 60px;
+    }
+
+    .menu section {
+        border-left: 1px solid #ccc;
+        padding-left: 20px;
+    }
+
+    footer {
+        padding: 50px 20%;
+    }
+
+    footer>:nth-child(1) {
+        width: 100%;
+        display: flex;
+        gap: 30px;
+    }
+
+    footer>:nth-child(2) {
+        padding-top: 40px;
+    }
+
+    footer div a {
+        font-size: 1.2rem;
+    }
+}
+
+/* end */
